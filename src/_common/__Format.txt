@@ -1,0 +1,147 @@
+/**
+ * @file       Format.h
+ * @brief      함수 설정
+ * @author     HDC
+ * @note      
+ * @date       2021.07.16
+ * @change     2021.07.16 최초 생성
+*/
+#pragma once
+#include "_global.h"
+
+/* ------------------------------------------------------------------------ 설정 및 기타 정의 (Macro or Structure definition) */
+/* ------------------------------------------------------------------------ 노출 변수 및 노출 함수 선언 (Global Function) */
+extern void Format_Init();
+extern void Format_Sleep();
+
+/* ############################################################# */
+/* ------------------------------------------------------------------------ 디버깅 및 테스트 함수들 */
+#if PRINT_MANAGER
+extern char MNG_Format();
+#endif
+
+
+
+
+
+################################################################################# xxx.c 파일
+#include "Format.h"
+
+/* ------------------------------------------------------------------------ 전역, 내부 변수 및 정의 (Global variable) */
+/* ------------------------------------------------------------------------ 내부함수 선언, HW재정의 (IRQ 등....) */
+/* ------------------------------------------------------------------------ 함수 정의 (static, extern 생략하지 말것) */
+extern void Format_Init()
+{
+}
+extern void Format_Sleep()
+{
+}
+
+/* ------------------------------------------------------------------------ 디버깅 및 테스트 함수들 */
+#if PRINT_MANAGER
+extern char MNG_Format() {
+    char key = 'M';
+
+    while (true) {
+        switch (toupper(key)) {
+            case 'M':
+            case ' ': {
+                mprint("\r\n-------------- [TEST] %-16s --------------\r\n", __FUNCTION__);                
+                mprint("#    > A: loop 1s [exit:'x'] \r\n");
+                mprint("#    > Q:    W:    E:    R:    T:                          \r\n");
+                mprint("#    > 1:    2:    3:    4:    5:                          \r\n");
+                mprint("# \r\n----------------- M: Menu   X: Exit -----------------\r\n");
+            } break;
+
+			/* ##### */
+            case 'A': 
+				while (!DUart_IsRxChar('x'))
+				{
+					Delay_ms(1000);
+				}
+				break;
+            /* ##### */
+            case 'Q': break;
+            case 'W': break;
+            case 'E': break;
+            /* ##### */
+            case '1': break;
+            case '2': break;
+            case '3': break;
+            
+			/* ########################### */
+            case 'X': return 'M';  /* Exit */
+        } /*  switch(toupper(key)) */
+        mprint("Select> ");
+        key = DUart_WaitCharBlocking();
+        mprint("%c \r\n", key);
+    } /*  while( true ) */
+}
+/* ############################################################# end Manage */
+#endif
+
+
+
+
+
+################################################################################# _manager.c 파일
+static void Manage_Menu() {
+	char key = 'M';
+#define MENU()   \
+		mprint("\r\n################ [ Manager Mode] ################\r\n");                   \
+		mprint("####################  Menu  #####################\r\n");                       \
+		mprint("# A: Bsp               B: Uart             C: \r\n");                          \
+		mprint("# D: Led               E: Switch           F: \r\n");                          \
+		mprint("# G:                   H:                  I: \r\n");                          \
+		mprint("# \r\n");                                                                      \
+		mprint("# 1:                   2:                  3: \r\n");                          \
+		mprint("# 4:                   5:                  6: \r\n");                          \
+		mprint("# \r\n");                                                                      \
+		mprint("# 0: type size check   ~: Board reset      !: Device Infomation \r\n");        \
+		mprint("# \r\n");                                                                      \
+		mprint("################### X: Exit ##################### \r\n");
+    COMPANY_COPYRIGHT();
+
+    while (true) {
+    	if( key == 'M' || key == ' ') { MENU(); }
+    	mprint("Select> ");
+		key = DUart_WaitCharBlocking();
+		mprint("%c \r\n", key);
+
+        switch (toupper(key)) {
+#if PRINT_MANAGER
+            /* #### */
+            case 'A': key = MNG_Bsp();  break;
+            case 'B': key = MNG_Uart(); break;
+            case 'C': break;
+            case 'D': key = MNG_Led();  break;
+            /* case 'E': key = MNG_Switch(); break; */
+            case 'F': break;
+            case 'G': break;
+            case 'H': break;
+            case 'I': break;
+            /* #### */
+            case '1': break;
+            case '2': break;
+            case '3': break;
+            case '4': break;
+            case '5': break;
+            case '6': break;
+#endif
+            /* #### 특수 처리 */
+            case '0': Manage_TypeSizeCheck(); break;
+            case '~': Bsp_Reset();            break;
+            case '!': Manage_DeviceInfo();    break;
+            case 'X': return; /* Exit */
+        }  /*  switch(toupper(key)) */
+    } /*  while (true) */
+}
+
+
+
+
+
+
+
+
+

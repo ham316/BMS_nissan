@@ -1,0 +1,208 @@
+VERSION ""
+
+
+NS_ :
+  CM_
+  BA_DEF_
+  BA_
+  VAL_
+  BA_DEF_DEF_
+  SIG_VALTYPE_
+
+BS_:
+
+BU_: Vector__XXX
+
+
+BO_ 56 EIS_Result_Res4: 8 Vector__XXX
+
+BO_ 55 EIS_Result_Res3: 8 Vector__XXX
+
+BO_ 54 EIS_Result_Res2: 8 Vector__XXX
+
+BO_ 53 EIS_Result_Res1: 8 Vector__XXX
+
+BO_ 52 EIS_Measure_Res5: 8 Vector__XXX
+
+BO_ 30 IO_Status: 8 Vector__XXX
+SG_ KL30B_PC : 6|1@1+ (1,0) [0|1] "" Vector__XXX
+SG_ FET_INT : 3|1@1+ (1,0) [0|1] "" Vector__XXX
+SG_ FET_INB : 2|1@1+ (1,0) [0|1] "" Vector__XXX
+SG_ FET_INA : 1|1@1+ (1,0) [0|1] "" Vector__XXX
+SG_ FET_EN : 0|1@1+ (1,0) [0|1] "" Vector__XXX
+SG_ FET_DG2 : 5|1@1+ (1,0) [0|1] "" Vector__XXX
+SG_ FET_DG1 : 4|1@1+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 29 Condition_2: 8 Vector__XXX
+SG_ SOC_A : 32|16@1- (0.01,0) [-327.68|327.67] "" Vector__XXX
+SG_ AC_R : 16|16@1- (0.01,0) [-327.68|327.67] "" Vector__XXX
+SG_ DC_R : 0|16@1- (0.01,0) [-327.68|327.67] "" Vector__XXX
+
+BO_ 28 Condition_1: 8 Vector__XXX
+SG_ CurrentCoulumCounting : 0|32@1- (1,0) [-2147483648|2147483647] "" Vector__XXX
+SG_ BattSOH : 48|16@1+ (0.01,0) [0|655.35] "" Vector__XXX
+SG_ BattSOC : 32|16@1+ (0.01,0) [0|655.35] "%" Vector__XXX
+
+BO_ 38 Deb_Ctrl: 8 Vector__XXX
+SG_ SBC_WD_Refresh : 3|1@1+ (1,0) [0|1] "" Vector__XXX
+SG_ SBC_WD_Disable : 2|1@1+ (1,0) [0|1] "" Vector__XXX
+SG_ SBC_Standby : 1|1@1+ (1,0) [0|1] "" Vector__XXX
+SG_ SBC_Run : 0|1@1+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 51 EIS_Sts: 8 Vector__XXX
+SG_ EIS_Crc_Sts : 0|2@1+ (1,0) [0|3] "" Vector__XXX
+
+BO_ 49 EIS_RCT: 8 Vector__XXX
+SG_ EIS_Rct : 0|64@1- (1,0) [-1.7E308|1.7E308] "" Vector__XXX
+
+BO_ 50 EIS_RS: 8 Vector__XXX
+SG_ EIS_Rs : 0|64@1- (1,0) [-1.7E308|1.7E308] "" Vector__XXX
+
+BO_ 48 EIS_SOH: 8 Vector__XXX
+SG_ EIS_Soh : 0|64@1- (1,0) [-1.7E308|1.7E308] "" Vector__XXX
+
+BO_ 27 EIS_Info: 8 Vector__XXX
+SG_ EIS_Sts_Success : 2|1@1+ (1,0) [0|1] "" Vector__XXX
+SG_ EIS_Sts_Ready : 1|1@1+ (1,0) [0|1] "" Vector__XXX
+SG_ EIS_Sts_Busy : 0|1@1+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 37 EIS_Ctrl: 8 Vector__XXX
+SG_ EIS_mStop : 2|2@1+ (1,0) [0|3] "" Vector__XXX
+SG_ EIS_mStart : 0|2@1+ (1,0) [0|3] "" Vector__XXX
+
+BO_ 19 BattCellTemper: 8 Vector__XXX
+SG_ CT_Max : 40|16@1- (1,0) [-32768|32767] "" Vector__XXX
+SG_ Temperature33771_1 : 16|16@1- (0.01,0) [-327.68|327.67] "Analog" Vector__XXX
+SG_ Temperature33771_0 : 0|16@1- (0.01,0) [-327.68|327.67] "Analog" Vector__XXX
+
+BO_ 16 BMS_Version: 8 Vector__XXX
+SG_ VerInfo_Patch : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+SG_ VerInfo_Minor : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+SG_ VerInfo_Major : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 2533523456 Reprogramming_BMS_Resp: 8 Vector__XXX
+SG_ Reprogramming_BMS_Resp_Data_7 : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+SG_ Reprogramming_BMS_Resp_Data_6 : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+SG_ Reprogramming_BMS_Resp_Data_5 : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+SG_ Reprogramming_BMS_Resp_Data_4 : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+SG_ Reprogramming_BMS_Resp_Data_3 : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+SG_ Reprogramming_BMS_Resp_Data_1 : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+SG_ Reprogramming_BMS_Resp_Data_2 : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+SG_ Reprogramming_BMS_Resp_Data_0 : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 2533457921 Reprogramming_Data: 8 Vector__XXX
+SG_ Reprog_Data7 : 56|8@1- (1,0) [-128|127] "" Vector__XXX
+SG_ Reprog_Data6 : 48|8@1- (1,0) [-128|127] "" Vector__XXX
+SG_ Reprog_Data5 : 40|8@1- (1,0) [-128|127] "" Vector__XXX
+SG_ Reprog_Data4 : 32|8@1- (1,0) [-128|127] "" Vector__XXX
+SG_ Reprog_Data3 : 24|8@1- (1,0) [-128|127] "" Vector__XXX
+SG_ Reprog_Data2 : 16|8@1- (1,0) [-128|127] "" Vector__XXX
+SG_ Reprog_Data1 : 8|8@1- (1,0) [-128|127] "" Vector__XXX
+SG_ Reprog_Data0 : 0|8@1- (1,0) [-128|127] "" Vector__XXX
+
+BO_ 2533425155 Reprogramming: 8 Vector__XXX
+SG_ Rep_SN : 24|4@1+ (1,0) [0|15] "" Vector__XXX
+SG_ Rep_Stx : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+SG_ Rep_MessageType : 28|4@1+ (1,0) [0|15] "" Vector__XXX
+SG_ Rep_DataLength : 8|16@1+ (1,0) [0|65535] "" Vector__XXX
+SG_ Rep_Data : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+SG_ Rep_Crc16 : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+
+BO_ 26 BatteryUsageCapacity: 8 Vector__XXX
+SG_ CumulativeDischargeCapacity : 32|32@1+ (0.1,0) [0|4294967.295] "" Vector__XXX
+SG_ CumulativeChargeCapacity : 0|32@1+ (0.1,0) [0|4294967.295] "" Vector__XXX
+
+BO_ 36 WriteBmsData: 8 Vector__XXX
+SG_ WriteBattSOC : 0|16@1+ (0.1,0) [0|6553.5] "" Vector__XXX
+
+BO_ 18 BmsDiag: 8 Vector__XXX
+SG_ ERROR_SOH : 40|2@1+ (1,0) [0|3] "" Vector__XXX
+SG_ ERROR_SOC_A : 36|2@1+ (1,0) [0|3] "" Vector__XXX
+SG_ ERROR_SOC : 38|2@1+ (1,0) [0|3] "" Vector__XXX
+SG_ ERROR_Level : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+SG_ ERROR_Diff_T : 20|2@1+ (1,0) [0|3] "" Vector__XXX
+SG_ ERROR_DC_R : 32|2@1+ (1,0) [0|3] "" Vector__XXX
+SG_ ERROR_Cell_UV : 16|2@1+ (1,0) [0|3] "" Vector__XXX
+SG_ ERROR_Cell_OV : 14|2@1+ (1,0) [0|3] "" Vector__XXX
+SG_ ERROR_AC_R : 34|2@1+ (1,0) [0|3] "" Vector__XXX
+SG_ ERROR_FetOT : 22|2@1+ (1,0) [0|3] "" Vector__XXX
+SG_ ERROR_FET1 : 1|1@1+ (1,0) [0|1] "" Vector__XXX
+SG_ ERROR_CellV_Diff : 18|2@1+ (1,0) [0|3] "" Vector__XXX
+SG_ ERROR_BattUV : 4|2@1+ (1,0) [0|3] "" Vector__XXX
+SG_ ERROR_BattUT : 12|2@1+ (1,0) [0|3] "" Vector__XXX
+SG_ ERROR_BattUC : 8|2@1+ (1,0) [0|3] "" Vector__XXX
+SG_ ERROR_BattOV : 2|2@1+ (1,0) [0|3] "" Vector__XXX
+SG_ ERROR_BattOT : 10|2@1+ (1,0) [0|3] "" Vector__XXX
+SG_ ERROR_BattOC : 6|2@1+ (1,0) [0|3] "" Vector__XXX
+SG_ ERROR_FET0 : 0|1@1+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 17 BatteryStatus: 8 Vector__XXX
+SG_ CmdClear : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+SG_ IG : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 35 KL30B_PC_Self_P_Ctrl: 8 Vector__XXX
+SG_ Sleep_Req_Time_sec : 8|32@1+ (1,0) [0|4294967295] "" Vector__XXX
+SG_ Sleep_Req : 1|1@1+ (1,0) [0|1] "" Vector__XXX
+SG_ Self_P_Ctrl : 0|1@1+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 34 CellBalCtrl: 8 Vector__XXX
+SG_ CellBalTimer3 : 32|8@1- (1,0) [-128|127] "" Vector__XXX
+SG_ CellBalTimer2 : 24|8@1- (1,0) [-128|127] "" Vector__XXX
+SG_ CellBalTimer1 : 16|8@1- (1,0) [-128|127] "" Vector__XXX
+SG_ CellBalTimer0 : 8|8@1- (1,0) [-128|127] "" Vector__XXX
+SG_ CellBalCtrl3 : 4|1@1+ (1,0) [0|1] "" Vector__XXX
+SG_ CellBalCtrl2 : 3|1@1+ (1,0) [0|1] "" Vector__XXX
+SG_ CellBalCtrl1 : 2|1@1+ (1,0) [0|1] "" Vector__XXX
+SG_ CellBalCtrl0 : 1|1@1+ (1,0) [0|1] "" Vector__XXX
+SG_ CellBalComfirm : 0|1@1+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 25 CellBalMonitor: 8 Vector__XXX
+SG_ CellBal_Sts_3 : 5|1@1+ (1,0) [0|1] "" Vector__XXX
+SG_ CellBal_Sts_2 : 4|1@1+ (1,0) [0|1] "" Vector__XXX
+SG_ CellBal_Sts_1 : 1|1@1+ (1,0) [0|1] "" Vector__XXX
+SG_ CellBal_Sts_0 : 0|1@1+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 33 RelayCtrl: 8 Vector__XXX
+SG_ CntlFET_Power_on : 1|1@1+ (1,0) [0|1] "" Vector__XXX
+SG_ CntlFET_Power_off : 0|1@1+ (1,0) [0|1] "" Vector__XXX
+SG_ CntlFET_discharge_on : 3|1@1+ (1,0) [0|1] "" Vector__XXX
+SG_ CntlFET_discharge_off : 2|1@1+ (1,0) [0|1] "" Vector__XXX
+SG_ CntlFET_charge_on : 5|1@1+ (1,0) [0|1] "" Vector__XXX
+SG_ CntlFET_charge_off : 4|1@1+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 24 PackVolt_2: 8 Vector__XXX
+SG_ Kl30B : 16|16@1+ (0.01,0) [0|655.35] "V" Vector__XXX
+SG_ Kl30 : 0|16@1+ (0.01,0) [0|655.35] "V" Vector__XXX
+
+BO_ 23 PackVolt_1: 8 Vector__XXX
+SG_ CellStackVolt : 0|16@1+ (0.001,0) [0|65.535] "" Vector__XXX
+
+BO_ 20 Temperature: 8 Vector__XXX
+SG_ IC_Temperature : 32|16@1- (0.1,0) [-3276.8|3276.7] "Analog" Vector__XXX
+SG_ FetTemperature : 0|16@1- (0.01,0) [-327.68|327.67] "Analog" Vector__XXX
+
+BO_ 22 CurrentSensor: 8 Vector__XXX
+SG_ PrimeCurrent : 0|32@1- (0.01,0) [-21474836.48|21474836.47] "A" Vector__XXX
+
+BO_ 21 BattCellVolt00: 8 Vector__XXX
+SG_ CellV03 : 48|16@1+ (0.0001,1) [2|1.065535] "V" Vector__XXX
+SG_ CellV02 : 32|16@1+ (0.0001,0) [2|1.065535] "V" Vector__XXX
+SG_ CellV01 : 16|16@1+ (0.0001,0) [2|1.065535] "V" Vector__XXX
+SG_ CellV00 : 0|16@1+ (0.0001,0) [1|1.065535] "V" Vector__XXX
+
+BA_DEF_  "BusType" STRING ;
+BA_DEF_ SG_  "GenSigStartValue" FLOAT -3.4E+038 3.4E+038;
+
+BA_DEF_DEF_  "BusType" "CAN";
+BA_DEF_DEF_  "GenSigStartValue" 0;
+
+BA_ "BusType" "CAN";
+
+BA_ "GenSigStartValue" SG_ 21 CellV03 2;
+BA_ "GenSigStartValue" SG_ 21 CellV02 2;
+BA_ "GenSigStartValue" SG_ 21 CellV01 2;
+BA_ "GenSigStartValue" SG_ 21 CellV00 10000.01;
+
+SIG_VALTYPE_ 49 EIS_Rct : 2;
+SIG_VALTYPE_ 50 EIS_Rs : 2;
+SIG_VALTYPE_ 48 EIS_Soh : 2;

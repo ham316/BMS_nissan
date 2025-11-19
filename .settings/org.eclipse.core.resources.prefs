@@ -1,0 +1,14 @@
+eclipse.preferences.version=1
+encoding//src/_global.c=UTF-8
+encoding//src/_global.h=UTF-8
+encoding//src/_manager.c=UTF-8
+encoding//src/board/Can.c=UTF-8
+encoding//src/board/Can.h=UTF-8
+encoding//src/board/Gpio.c=UTF-8
+encoding//src/board/Gpio.h=UTF-8
+encoding//src/board/Uart.c=UTF-8
+encoding//src/board/Uart.h=UTF-8
+encoding//src/board/_include.h=UTF-8
+encoding//src/main.c=UTF-8
+encoding//src/sensor/FS26.c=UTF-8
+encoding//src/sensor/MC33772C.c=UTF-8
